@@ -1,0 +1,13 @@
+invoice_number,customer_name,contact_name,customer_email,amount,currency,issue_date,due_date,status,amount_paid
+CSV-1108,Ridgeway Plumbing,Dave Ridgeway,dave@ridgeway-plumbing.test,1675.0,USD,2026-09-18,2026-10-18,issued,0
+CSV-1109,Willow Home Care,Ruth Adams,office@willow-homecare.test,325.0,USD,2026-09-04,2026-10-04,issued,0
+CSV-1110,Kestrel Logistics,Ben Carter,accounts@kestrel-logistics.test,3175.0,USD,2026-09-12,2026-10-12,issued,793.75
+CSV-1111,Orion Legal LLP,Marcus Bell,billing@orion-legal.test,1525.0,USD,2026-08-22,2026-09-21,issued,0
+CSV-1112,Sable Photography,Jade Okafor,jade@sable-photo.test,425.0,USD,2026-08-06,2026-09-05,issued,0
+CSV-1113,Ironclad Storage,Victor Hale,ap@ironclad-storage.test,2675.0,USD,2026-07-18,2026-08-17,issued,0
+CSV-1114,Summit Roofing Co.,Greg Holloway,office@summit-roofing.test,1225.0,USD,2026-06-20,2026-07-20,issued,0
+CSV-1115,Cedar Ridge Vet Clinic,Dr. Hannah Lee,admin@cedarridge-vet.test,5650.0,USD,2026-10-09,2026-11-08,issued,0
+CSV-1116,Ridgeway Plumbing,Dave Ridgeway,dave@ridgeway-plumbing.test,650.0,USD,2026-10-23,2026-11-22,issued,0
+CSV-1117,Northgate Accounting,Ian Walsh,payables@northgate-cpa.test,1075.0,USD,2026-10-14,2026-11-13,issued,0
+CSV-1118,Willow Home Care,Ruth Adams,office@willow-homecare.test,5850.0,USD,2026-11-18,2026-12-18,draft,0
+CSV-1119,Pinecrest Realty,Laura Kim,laura@pinecrest-realty.test,1700.0,USD,2026-11-23,2026-12-23,draft,0
